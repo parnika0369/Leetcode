@@ -123,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/parnika0369/Leetcode/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/parnika0369/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/parnika0369/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/parnika0369/Leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Binary Search
 |  |
 | ------- |
@@ -275,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1278-palindrome-partitioning-iii](https://github.com/parnika0369/Leetcode/tree/master/1278-palindrome-partitioning-iii) |
 | [1626-best-team-with-no-conflicts](https://github.com/parnika0369/Leetcode/tree/master/1626-best-team-with-no-conflicts) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/parnika0369/Leetcode/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/parnika0369/Leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Combinatorics
 |  |
 | ------- |
