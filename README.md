@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/parnika0369/Leetcode/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/parnika0369/Leetcode/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/parnika0369/Leetcode/tree/master/1926-nearest-exit-from-entrance-in-maze) |
+| [2104-sum-of-subarray-ranges](https://github.com/parnika0369/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2295-replace-elements-in-an-array](https://github.com/parnika0369/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/parnika0369/Leetcode/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/parnika0369/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -422,6 +423,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/parnika0369/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/parnika0369/Leetcode/tree/master/0503-next-greater-element-ii) |
 | [0853-car-fleet](https://github.com/parnika0369/Leetcode/tree/master/0853-car-fleet) |
+| [2104-sum-of-subarray-ranges](https://github.com/parnika0369/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 ## Merge Sort
 |  |
 | ------- |
@@ -436,6 +438,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/parnika0369/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/parnika0369/Leetcode/tree/master/0503-next-greater-element-ii) |
 | [0853-car-fleet](https://github.com/parnika0369/Leetcode/tree/master/0853-car-fleet) |
+| [2104-sum-of-subarray-ranges](https://github.com/parnika0369/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 ## Queue
 |  |
 | ------- |
